@@ -26,8 +26,8 @@
 
 | Lesson | Topic | Status |
 | :---: | :--- | :---: |
-| **01** | *Coming soon...* | 🤍 To Do |
-| **02** | *Coming soon...* | 🤍 To Do |
+| **01** | [Welcome to the AI Fluency Framework](lesson-01.md) | 🌸 Done |
+| **02** | [Why Do We Need AI Fluency?](lesson-02.md) | 🌸 Done |
 | **03** | *Coming soon...* | 🤍 To Do |
 | **04** | *Coming soon...* | 🤍 To Do |
 | **05** | *Coming soon...* | 🤍 To Do |
